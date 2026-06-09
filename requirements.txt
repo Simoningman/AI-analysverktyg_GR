@@ -1,0 +1,14 @@
+streamlit
+sentence-transformers
+numpy
+tqdm
+gpt4all
+docling
+pymupdf
+pandas
+Pillow
+python-docx
+openpyxl
+python-pptx
+reportlab
+pillow

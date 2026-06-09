@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter/VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data/Artifacts
+data/*
+!data/.keep
+*.log
+
+# Streamlit
+.streamlit/
